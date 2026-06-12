@@ -1,46 +1,30 @@
-\# Eye Care \& Quran Ayat Reminder 👁️📖
+# 👁️ Eye Care & Quran Reminder 📖
+
+একটি পাইথন-ভিত্তিক উইন্ডোজ ব্যাকগ্রাউন্ড অ্যাপ্লিকেশন, যা প্রতি **৬০ মিনিট পর পর ৩ মিনিটের জন্য** আপনার কম্পিউটার স্ক্রিন লক করে চোখের বিশ্রামের সুযোগ করে দেয় এবং স্ক্রিনে সুন্দরভাবে **কুরআনের আয়াত (আরবি, উচ্চারণ ও বাংলা অর্থসহ)** প্রদর্শন করে। 
+
+## ✨ বৈশিষ্ট্যসমূহ (Features)
+- **অটোমেটিক স্ক্রিন লক:** প্রতি ৬০ মিনিট পর পর স্ক্রিনটি সম্পূর্ণ কালো হয়ে লক হয়ে যাবে।
+- **চোখের যত্ন (Eye Care):** স্ক্রিন লক হওয়ার প্রথম ৭ সেকেন্ড চোখের বিশ্রাম এবং পানি পানের রিমাইন্ডার দেবে।
+- **কুরআনের আলো:** ব্রেকের বাকি সময় স্বয়ংক্রিয়ভাবে ডাটাবেস থেকে র্যান্ডম কুরআনের আয়াত (অর্থ ও উচ্চারণসহ) পরিবর্তন করে দেখাবে।
+- **কিবোর্ড লক:** ব্রেকের ৩ মিনিট সময় পিসিতে অন্য কোনো কাজ করা যাবে না (Alt+F4, Win Key, Tab ব্লক থাকবে)।
+- **স্টার্টআপ সাপোর্ট:** পিসি অন হওয়ার সাথে সাথে ব্যাকগ্রাউন্ডে নীরবে চালু হয়ে যায়।
+
+## 🛠️ টেকনোলজি স্ট্যাক (Tech Stack)
+- **Language:** Python
+- **GUI Library:** Tkinter
+- **Libraries Used:** `keyboard`, `pyinstaller`
+- **Database:** JSON (`ayats_db.json`)
 
 
+## 🚀 রান করার নিয়ম (How to Run)
 
-An automated Windows background application built with Python and Tkinter that helps control screen time fatigue by enforcing mandatory screen breaks. During the break, it locks the screen and displays beautiful, randomly selected Quranic verses along with their Arabic text, Bengali transliteration (pronunciation), and Bengali meaning.
+### 🔹 সাধারণ ব্যবহারকারীদের জন্য (For General Users):
+আপনার পিসিতে পাইথন ইনস্টল করা না থাকলেও চলবে। 
+১. রিলিজ বা `dist` ফোল্ডার থেকে সরাসরি **`eyecare_remind.exe`** ফাইলটি ডাউনলোড করে নিন।
+২. ফাইলটির ওপর ডাবল ক্লিক করে রান করুন (ব্যাকগ্রাউন্ডে চালু হয়ে যাবে)।
 
-
-
-\## Features ✨
-
-\- \*\*Smart Break Enforcement:\*\* Automatically locks the screen every 80 minutes for a 3-minute mandatory break.
-
-\- \*\*Strict Key Blocking:\*\* Blocks system keys (`Win`, `Alt+F4`, `Tab`, `Esc`) during breaks to prevent accidental or intentional bypass.
-
-\- \*\*Rich Database:\*\* Loaded with 250+ inspiring and comforting Quranic Ayats.
-
-\- \*\*Triple-Layer Display:\*\* Displays Arabic text, Bengali pronunciation (Transliteration), and Bengali translation beautifully centered.
-
-\- \*\*Anti-Clipping Design:\*\* Automatically wraps long verses safely (`wraplength`) so text never cuts off regardless of the display resolution.
-
-\- \*\*Silent Background Run:\*\* The `.pyw` extension ensures it runs invisibly in the background without opening any command prompt windows.
-
-
-
-\## UI Preview Design 🎨
-
-\- \*\*Background:\*\* Fullscreen pitch black (`#000000`) for maximum eye relaxation.
-
-\- \*\*Arabic Text:\*\* Deep elegant Red (`#A34A58`) in large Traditional Arabic font.
-
-\- \*\*Transliteration:\*\* Soft Premium Gold (`#D4AF37`) for crystal-clear readability.
-
-\- \*\*Translation:\*\* Subtle calming gray (`#A0A0A0`) with Surah references.
-
-
-
-\## Project Structure 📁
-
-```text
-
-├── eyecare\_remind.pyw   # Main application script (GUI \& Timer logic)
-
-├── ayats\_db.json        # Database containing 250 Ayats with pronunciation \& meaning
-
-└── README.md            # Documentation file
-
+### 🔹 ডেভেলপারদের জন্য (For Developers / Source Code):
+আপনি যদি কোডটি নিজে মডিফাই বা রান করতে চান:
+১. প্রথমে ডিপেন্ডেন্সিগুলো ইনস্টল করে নিন:
+   ```bash
+   pip install keyboard pyinstaller
